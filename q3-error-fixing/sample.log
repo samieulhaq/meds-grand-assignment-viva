@@ -1,1 +1,10 @@
 
+[2026-05-01 10:23:45] TEST START: rv32i-add
+[2026-05-01 10:23:46] TEST PASS: rv32i-add (0.82s)
+[2026-05-01 10:23:47] TEST START: rv32i-aub
+[2026-05-01 10:23:48] TEST PASS: rv32i-aub (0.65s)
+[2026-05-01 10:23:49] TEST START: rv64i-mul (long-running)
+[2026-05-01 10:23:59] TEST FAIL: rv64i-mul (8.42s)
+[2026-05-01 10:24:00] TEST START: rv32i-div
+[2026-05-01 10:24:01] TEST SKIP: rv32i-div (not implemented)
+[2026-05-01 10:30:12] SUMMARY: 4 tests, 2 passed, 1 failed, 1 skipped
